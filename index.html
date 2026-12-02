@@ -19,7 +19,7 @@
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92vw);margin:0 auto}
+.wrap{width:min(1000px,90vw);margin:0 auto}
 .display{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:1}
 
 /* animated background */
@@ -47,12 +47,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .links a:hover::after{width:100%}
 
 /* hero */
-.hero{position:relative;min-height:calc(100vh - 66px);display:flex;align-items:center;padding:70px 0 90px;overflow:hidden}
+.hero{position:relative;display:flex;align-items:center;padding:72px 0 64px;overflow:hidden}
 .hero .wrap{position:relative;z-index:2}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--red2);border:1px solid rgba(229,9,26,.4);padding:8px 14px;border-radius:999px;background:rgba(229,9,26,.08)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--red2);animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,43,59,.7)}50%{box-shadow:0 0 0 8px rgba(255,43,59,0)}}
-h1{font-size:clamp(38px,6vw,92px);margin:24px 0 26px}
+h1{font-size:clamp(36px,5.4vw,80px);margin:0 0 22px}
 .line{display:block;overflow:hidden;white-space:nowrap;padding-bottom:.04em}
 .line span{display:inline-block;transform:translateY(110%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
 .line:nth-child(2) span{animation-delay:.12s}.line:nth-child(3) span{animation-delay:.24s}.line:nth-child(4) span{animation-delay:.36s}
@@ -61,13 +61,13 @@ h1{font-size:clamp(38px,6vw,92px);margin:24px 0 26px}
 .lead{max-width:640px;font-size:19px;color:#d9d4d5;opacity:0;animation:fade .9s .55s forwards}
 .lead b{color:var(--ink)}
 @keyframes fade{to{opacity:1}}
-.ctas{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;opacity:0;animation:fade .9s .75s forwards}
+.ctas{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap;opacity:0;animation:fade .9s .75s forwards}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:12px;font-weight:600;font-size:15px;transition:transform .2s,box-shadow .2s,background .2s}
 .btn.primary{background:var(--red);box-shadow:var(--glow)}
 .btn.primary:hover{transform:translateY(-2px);background:var(--red2);box-shadow:0 0 60px rgba(229,9,26,.7)}
 .btn.ghost{border:1px solid var(--line);background:rgba(255,255,255,.03)}
 .btn.ghost:hover{border-color:var(--red);transform:translateY(-2px)}
-.wheel{position:absolute;right:-180px;top:50%;width:640px;height:640px;transform:translateY(-50%);z-index:1;opacity:.5;animation:wheel 50s linear infinite}
+.wheel{position:absolute;right:-170px;top:50%;width:520px;height:520px;transform:translateY(-50%);z-index:1;opacity:.5;animation:wheel 50s linear infinite}
 .wheel svg{width:100%;height:100%}
 @keyframes wheel{to{transform:translateY(-50%) rotate(360deg)}}
 .scroll-hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:24px;height:40px;border:2px solid var(--line);border-radius:14px;z-index:2}
@@ -83,39 +83,39 @@ h1{font-size:clamp(38px,6vw,92px);margin:24px 0 26px}
 @keyframes marquee{to{transform:translateX(-50%)}}
 
 /* sections */
-section{padding:110px 0;position:relative}
+section{padding:64px 0;position:relative}
 .kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--red2);font-weight:700;margin-bottom:16px;display:flex;align-items:center;gap:12px}
 .kicker::before{content:"";width:34px;height:2px;background:var(--red)}
-h2{font-size:clamp(38px,5.4vw,68px);margin-bottom:26px}
+h2{font-size:clamp(32px,4.4vw,54px);margin-bottom:18px}
 .sub{color:var(--mute);max-width:700px;font-size:18px}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}.d6{transition-delay:.48s}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
-.about-text{font-size:21px;line-height:1.55;color:#e3dedf}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:start}
+.about-text{font-size:18.5px;line-height:1.55;color:#e3dedf}
 .about-text b{color:var(--red2)}
-.beliefs{display:grid;gap:16px}
-.belief{display:flex;gap:18px;padding:22px 22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));transition:border-color .3s,transform .3s}
+.beliefs{display:grid;gap:12px}
+.belief{display:flex;gap:16px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));transition:border-color .3s,transform .3s}
 .belief:hover{border-color:rgba(229,9,26,.6);transform:translateX(6px)}
 .belief .n{font-family:Anton,Impact,sans-serif;font-size:30px;color:var(--red);line-height:1;min-width:38px}
 .belief h3{font-size:17px;margin-bottom:4px}
 .belief p{color:var(--mute);font-size:15px}
 
 /* stats */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:46px}
-.stat{background:var(--panel);padding:38px 32px;position:relative;overflow:hidden;transition:background .3s}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:28px}
+.stat{background:var(--panel);padding:26px 24px;position:relative;overflow:hidden;transition:background .3s}
 .stat::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--red);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
 .stat.in::before{width:100%}
 .stat:hover{background:#150709}
-.stat .num{font-family:Anton,Impact,sans-serif;font-size:clamp(54px,6vw,84px);line-height:1;color:var(--ink)}
+.stat .num{font-family:Anton,Impact,sans-serif;font-size:clamp(42px,4.8vw,64px);line-height:1;color:var(--ink)}
 .stat .num em{font-style:normal;color:var(--red2)}
 .stat .lbl{margin-top:10px;color:var(--mute);font-size:15px;font-weight:500}
 
 /* assets */
-.assets{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:46px}
-.asset{padding:28px;border:1px solid var(--line);border-radius:18px;background:var(--panel);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.assets{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+.asset{padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--panel);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
 .asset::after{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;background:radial-gradient(circle,rgba(229,9,26,.28),transparent 70%);opacity:0;transition:opacity .4s}
 .asset:hover{transform:translateY(-4px);border-color:rgba(229,9,26,.55)}
 .asset:hover::after{opacity:1}
@@ -125,8 +125,8 @@ h2{font-size:clamp(38px,5.4vw,68px);margin-bottom:26px}
 .asset.wide{grid-column:1/-1;background:linear-gradient(120deg,#1a0508,var(--panel) 60%)}
 
 /* names */
-.groups{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:46px}
-.group{border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:26px 26px 14px}
+.groups{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:28px}
+.group{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:20px 22px 8px}
 .group header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .tag{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px}
 .tag.s{background:var(--red);color:#fff}
@@ -134,17 +134,17 @@ h2{font-size:clamp(38px,5.4vw,68px);margin-bottom:26px}
 .tag.t{background:rgba(255,255,255,.06);color:#e7e2e3;border:1px solid var(--line)}
 .tag.r{background:transparent;color:var(--mute);border:1px dashed rgba(255,255,255,.2)}
 .group header small{color:var(--mute);font-size:13px}
-.row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-top:1px solid var(--line);transition:padding .25s,color .25s}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);transition:padding .25s,color .25s}
 .row:hover{padding-left:8px;color:var(--red2)}
 .row b{font-weight:600}
 .row span{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
-.note{margin-top:18px;color:#6f696b;font-size:13px}
+.note{margin-top:12px;color:#6f696b;font-size:13px}
 
 /* product / plan */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
-.card{border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:32px}
-.card h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:30px;font-weight:400;margin-bottom:18px}
-.pill{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.card{border:1px solid var(--line);border-radius:18px;background:var(--panel);padding:24px 26px}
+.card h3{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:26px;font-weight:400;margin-bottom:10px}
+.pill{display:flex;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
 .pill:first-of-type{border-top:0}
 .pill i{font-style:normal;color:var(--red2);font-weight:700;min-width:110px;font-size:15px}
 .pill p{color:#d5d0d1;font-size:15.5px}
@@ -152,7 +152,7 @@ h2{font-size:clamp(38px,5.4vw,68px);margin-bottom:26px}
 .steps::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .steps .fill{position:absolute;left:11px;top:8px;width:2px;height:0;background:var(--red);box-shadow:var(--glow);transition:height 1.8s cubic-bezier(.2,.8,.2,1)}
 .steps.in .fill{height:calc(100% - 16px)}
-.step{position:relative;padding:0 0 22px}
+.step{position:relative;padding:0 0 14px}
 .step::before{content:"";position:absolute;left:-29px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--red)}
 .step b{display:block;font-size:13px;color:var(--red2);letter-spacing:.14em;text-transform:uppercase}
 .step p{color:#d5d0d1;font-size:15.5px}
@@ -160,12 +160,12 @@ h2{font-size:clamp(38px,5.4vw,68px);margin-bottom:26px}
 .timeline b{color:var(--red2)}
 
 /* why */
-.why{text-align:center;padding:130px 0}
-.why .big{font-size:clamp(40px,6.4vw,92px);max-width:16ch;margin:0 auto 26px}
+.why{text-align:center;padding:72px 0 80px}
+.why .big{font-size:clamp(34px,5vw,66px);max-width:18ch;margin:0 auto 18px}
 .why p{max-width:720px;margin:0 auto;color:#d9d4d5;font-size:19px}
 .why p b{color:var(--red2)}
 
-footer{border-top:1px solid var(--line);padding:46px 0 60px;color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
 footer .nda{color:var(--ink);font-weight:600}
 .age{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:2px solid var(--red);color:var(--red2);font-weight:700;font-size:13px;margin-right:12px}
@@ -213,7 +213,6 @@ footer .nda{color:var(--ink);font-weight:600}
     </svg>
   </div>
   <div class="wrap">
-    <span class="eyebrow"><span class="dot"></span>Elevator pitch</span>
     <h1 class="display">
       <span class="line"><span>A crypto-first</span></span>
       <span class="line"><span>casino that</span></span>
@@ -226,7 +225,6 @@ footer .nda{color:var(--ink);font-weight:600}
       <a href="#names" class="btn ghost">Biggest names</a>
     </div>
   </div>
-  <div class="scroll-hint" aria-hidden="true"></div>
 </header>
 
 <div class="ticker" aria-hidden="true">
@@ -238,7 +236,6 @@ footer .nda{color:var(--ink);font-weight:600}
 
 <section id="about">
   <div class="wrap">
-    <div class="kicker reveal">What we're about</div>
     <div class="about-grid">
       <div>
         <h2 class="display reveal d1">Distribution first.<br><span class="red">Casino second.</span></h2>
@@ -255,7 +252,6 @@ footer .nda{color:var(--ink);font-weight:600}
 
 <section id="numbers">
   <div class="wrap">
-    <div class="kicker reveal">The numbers</div>
     <h2 class="display reveal d1">Already built. <span class="red">Already signed.</span></h2>
     <div class="stats">
       <div class="stat reveal d1"><div class="num"><span class="count" data-to="4600">0</span><em>+</em></div><div class="lbl">creator channels mapped</div></div>
@@ -270,7 +266,6 @@ footer .nda{color:var(--ink);font-weight:600}
 
 <section id="assets">
   <div class="wrap">
-    <div class="kicker reveal">What we have</div>
     <h2 class="display reveal d1">The hard part, <span class="red">done.</span></h2>
     <div class="assets">
       <div class="asset wide reveal d1"><h3>Track record</h3><p>230+ creator deals signed for iGaming brands in 2025 and 2026. Best sprint: <b style="color:var(--ink)">61 signed from 531 contacted in six weeks.</b></p></div>
@@ -286,7 +281,6 @@ footer .nda{color:var(--ink);font-weight:600}
 
 <section id="names">
   <div class="wrap">
-    <div class="kicker reveal">Biggest names</div>
     <h2 class="display reveal d1">Who's on <span class="red">our list.</span></h2>
     <div class="groups">
       <div class="group reveal d1">
@@ -326,7 +320,6 @@ footer .nda{color:var(--ink);font-weight:600}
 
 <section id="plan">
   <div class="wrap">
-    <div class="kicker reveal">Product and plan</div>
     <h2 class="display reveal d1">How we <span class="red">win.</span></h2>
     <div class="split">
       <div class="card reveal d1">
@@ -352,7 +345,6 @@ footer .nda{color:var(--ink);font-weight:600}
 
 <section class="why">
   <div class="wrap">
-    <div class="kicker reveal" style="justify-content:center">Why us</div>
     <h2 class="display big reveal d1">Most casinos fail at <span class="red">getting players.</span></h2>
     <p class="reveal d2">We have already done that part: <b>230+ creator deals signed</b> across two iGaming campaigns, with the lists, rates and relationships ready to use on day one.</p>
   </div>
